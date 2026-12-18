@@ -66,7 +66,7 @@ Para diseñar la solución de software de TRANSAFE de forma colaborativa y orden
 
 ## 4. Enlaces de Diseño y Gestión (Scrum)
 
-* **Prototipo en Figma / Canva:** [Ver diseño UI/UX de TRANSAFE](PON_AQUI_EL_ENLACE_PUBLICO)
+* **Prototipo en Figma / Canva:** [Ver diseño UI/UX de TRANSAFE]([PON_AQUI_EL_ENLACE_PUBLICO](https://www.figma.com/design/Ho3S1q7nzUeWE7jfxRuJq9/Sin-t%C3%ADtulo?node-id=45-295&m=dev&t=J7mBfaOqaV8mzl8C-1))
 * **Tablero Scrum (GitHub Projects):** [Ver tablero de tareas y avances](https://github.com)
 
 ---
