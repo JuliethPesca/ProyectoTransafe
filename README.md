@@ -10,130 +10,77 @@
 
 ## 1. Propósito del Repositorio
 
-Este repositorio contiene la documentación, especificación y diagramación de los casos de uso del proyecto **TRANSAFE**, una plataforma web desarrollada para TranSoga S.A.S., orientada a centralizar la gestión de usuarios, conductores, vehículos, monitoreo, alertas, novedades e información administrativa de la empresa.
+Este repositorio contiene la documentación, especificación del diseño de software interfaz del proyecto **TRANSAFE**, una plataforma web desarrollada para TranSoga S.A.S., orientada a centralizar la gestión de usuarios, conductores, vehículos, monitoreo, alertas, novedades e información administrativa de la empresa.
 
-El propósito de este repositorio es representar las funcionalidades del sistema mediante el Lenguaje Unificado de Modelado (**UML**), identificando las interacciones entre los actores y la plataforma, así como los procesos que se realizan para cumplir con los requisitos establecidos.
+El propósito de este repositorio es documentar y centralizar los artefactos de diseño de software e interfaz de usuario (**UI/UX**) de **TRANSAFE**, siguiendo las prácticas de la metodología **Scrum**. 
 
-## 2. Estructura del Repositorio
+* **Problema que resuelve:** La dispersión de información operativa, el seguimiento manual de novedades y la falta de canales ágiles de alerta y calificación en el servicio de transporte de TranSoga S.A.S.
+* **Objetivo:** Diseñar una solución web intuitiva, segura y centralizada mediante prototipos de baja y alta fidelidad (wireframes y mockups), garantizando una experiencia de usuario consistente antes del desarrollo.
+* **Público objetivo:** Administradores operativos de la empresa, conductores en ruta y pasajeros del servicio de transporte.
 
-La documentación del proyecto se organizará de la siguiente manera:
+## 2. Tecnologías y Estructura del Repositorio
+
+### Tecnologías y Herramientas Previstas
+* **Control de versiones:** Git y GitHub (GitHub Projects para gestión Scrum).
+* **Editor de código:** Visual Studio Code.
+* **Diseño UI/UX y Prototipado:** Figma / Canva.
+* **Desarrollo Frontend (previsto):** HTML5, CSS3, JavaScript.
+
+### Estructura del Repositorio
+La documentación y los artefactos de diseño del proyecto se organizarán de la siguiente manera:
 
 ```bash
 ├── docs/
-│   ├── requisitos/
-│   │   ├── Especificacion_Requisitos_TRANSAFE.pdf
-│   │   └── Matriz_Requisitos_TRANSAFE.xlsx
-│   │
-│   ├── casos_de_uso/
-│   │   ├── especificaciones/             # Fichas de casos de uso
-│   │   └── diagramas/                   # Diagramas UML
-│   │       ├── gestion_usuarios/
-│   │       ├── gestion_vehiculos/
-│   │       ├── gestion_biometrica/
-│   │       ├── monitoreo_y_seguridad/
-│   │       ├── gestion_alertas/
-│   │       ├── calificacion_servicio/
-│   │       ├── rodamientos_y_polizas/
-│   │       └── reportes_y_consultas/
-│   │
-│   └── documentacion/                   # Documentos complementarios
-│
-├── templates/
-│   ├── plantilla_caso_de_uso.md
-│   └── plantilla_caso_de_uso.docx
-│
-└── README.md                            # Información y guía del repositorio
+│   ├── actas/
+│   │   ├── Acta_01_Concertacion_y_Propuestas.pdf
+│   │   └── Acta_02_Wireframes_y_Diseno_Final.pdf
+│   ├── evidencias_git/              # Capturas de configuración local por integrante
+│   └── requisitos/                  # Documentación base (SRS y matriz)
+├── diseno_ui/
+│   ├── 01_propuestas_individuales/  # Paletas de color, fuentes e íconos
+│   ├── 02_wireframes/               # Bocetos estructurales sin color ni imágenes
+│   └── 03_mockups_alta_fidelidad/   # Pantallas finales y enlace a Figma/Canva
+└── README.md                        # Información general y guía del proyecto
 ```
 
 
-## 3. Instrucciones Paso a Paso para el Desarrollo de los Casos de Uso
+## 3. Flujo de Trabajo y Metodología Scrum
 
-Para documentar y modelar correctamente las funcionalidades de TRANSAFE, se establece el siguiente flujo de trabajo:
+Para diseñar la solución de software de TRANSAFE de forma colaborativa y ordenada, se establece el siguiente flujo de trabajo:
 
 ```text
-[1. Identificar los requisitos funcionales]
+[1. Configurar entorno local de Git y GitHub]
                     ↓
-[2. Identificar los actores del sistema]
+[2. Concertar tareas y propuestas visuales (Acta 1)]
                     ↓
-[3. Definir los casos de uso]
+[3. Diseñar wireframes / estructura sin color]
                     ↓
-[4. Construir los diagramas UML]
+[4. Consensuar paleta de colores, fuentes e íconos]
                     ↓
-[5. Diligenciar las especificaciones]
+[5. Crear prototipos de alta fidelidad (Acta 2)]
                     ↓
-[6. Revisar y validar la documentación]
+[6. Validar accesibilidad, contraste y enlaces públicos]
                     ↓
-[7. Guardar los archivos en el repositorio]
+[7. Registrar trazabilidad en GitHub Projects]
 ```
 
-### Paso 1: Identificación de Requisitos y Alcance
+## 4. Enlaces de Diseño y Gestión (Scrum)
 
-- Consultar el documento de Especificación de Requisitos de Software (SRS) y la matriz de requisitos funcionales de TRANSAFE.
-- Identificar el requisito funcional relacionado con la funcionalidad que se va a documentar.
-- Reconocer los códigos y las descripciones establecidos en la matriz.
-- Determinar el objetivo, alcance y comportamiento esperado de cada funcionalidad.
-- Evitar incluir procesos que no estén contemplados dentro del alcance del proyecto.
-
-### Paso 2: Identificación de Actores
-
-TRANSAFE contempla tres actores principales que interactúan con la plataforma:
-
-**1. Administrador:**
-
-Es el encargado de gestionar y supervisar la información de la plataforma. Puede administrar usuarios, conductores y vehículos, consultar ubicaciones y recorridos, recibir alertas, gestionar novedades, controlar pólizas y rodamientos, y consultar reportes del sistema.
-
-**2. Conductor:**
-
-Es el usuario encargado de realizar las actividades relacionadas con su servicio de transporte. Puede registrarse, completar y actualizar sus datos, consultar la información de su vehículo, autenticarse mediante los mecanismos de validación establecidos, iniciar y finalizar su turno y activar alertas de emergencia mediante una palabra clave.
-
-**3. Pasajero:**
-
-Es el usuario que accede al módulo de calificación mediante el escaneo del código QR personal del conductor. Puede visualizar el nombre del conductor correspondiente, calificar el servicio de 1 a 5 estrellas y registrar comentarios u observaciones. También puede reportar incidentes mediante las opciones habilitadas en el formulario, sin necesidad de crear una cuenta o iniciar sesión.
-
-**Actores secundarios e integraciones externas:**
-
-- **Proveedor del servicio GPS:** suministra la información de ubicación de los vehículos mediante la plataforma GPS que utiliza la empresa.
-- **Servicio de notificaciones:** permite apoyar el envío de avisos y notificaciones relacionados con los procesos del sistema.
-
-Los componentes internos de TRANSAFE, como la base de datos, los formularios y los procesos de validación, no deben representarse como actores externos.
-
-### Paso 3: Construcción de los Diagramas UML
-
-Para elaborar los diagramas de casos de uso se pueden utilizar las siguientes herramientas:
-
-- [Draw.io](https://app.diagrams.net/)
-- [StarUML](https://staruml.io/)
-- [PlantUML](https://plantuml.com/)
-
-**Reglas de modelado UML:**
-
-- **Límite del sistema (Boundary):** representa la plataforma TRANSAFE y encierra los casos de uso correspondientes a sus funcionalidades.
-- **Actores (Stickman):** representan los usuarios o servicios externos que interactúan con el sistema.
-- **Asociación:** representa la comunicación entre un actor y un caso de uso.
-- **Relación `<<include>>`:** representa una funcionalidad obligatoria que forma parte de otro caso de uso. Su flecha discontinua apunta al caso de uso incluido.
-- **Relación `<<extend>>`:** representa una funcionalidad adicional u opcional que se ejecuta bajo determinadas condiciones. Su flecha discontinua apunta al caso de uso base.
-
-Los diagramas deben representar de manera clara las responsabilidades de cada actor y las funcionalidades disponibles en la plataforma, respetando los permisos y las condiciones establecidos en los requisitos.
-
-### Paso 4: Diligenciamiento de la Especificación
-
-Cada caso de uso debe contar con su respectiva ficha técnica, incluyendo el código, nombre, descripción, actores, requisitos asociados, precondiciones, flujo normal, flujos alternativos y postcondiciones.
-
-La información debe ser clara, coherente con la matriz de requisitos funcionales y representar el comportamiento esperado de TRANSAFE.
-
-### Paso 5: Validación y Control de Versiones
-
-- Comprobar que los diagramas correspondan con las especificaciones documentadas.
-- Verificar que cada caso de uso esté relacionado con sus requisitos funcionales.
-- Revisar que las relaciones UML estén correctamente representadas.
-- Guardar los diagramas y las fichas técnicas en las carpetas correspondientes.
-- Mantener actualizada la documentación mediante el control de versiones de Git y GitHub.
+* **Prototipo en Figma / Canva:** [Ver diseño UI/UX de TRANSAFE](PON_AQUI_EL_ENLACE_PUBLICO)
+* **Tablero Scrum (GitHub Projects):** [Ver tablero de tareas y avances](https://github.com)
 
 ---
 
-## 4. Organización de los Requisitos y Casos de Uso
+## 5. Equipo de Trabajo
 
-La documentación de los casos de uso se organizará tomando como referencia los seis requisitos funcionales generales establecidos en el documento SRS y los códigos específicos registrados en la matriz del proyecto.
+| Integrante | Rol en el Proyecto | Perfil de GitHub |
+| :--- | :--- | :--- |
+| **Stephany Julieth Pesca Riveros** | Scrum Master / Diseño UI | [@JuliethPesca](https://github.com) |
+| **José Santiago Peña González** | Desarrollador / Diseño UI | [@UsuarioGitHub](https://github.com) |
+| **Juliet Johana Ochoa Londoño** | Desarrolladora / Diseño UI | [@UsuarioGitHub](https://github.com) |
+
+
+
 
 ### Requisitos funcionales generales
 
@@ -208,41 +155,7 @@ Códigos específicos:
 Los códigos anteriores se toman como referencia de la matriz del proyecto. Su asociación definitiva con cada caso de uso debe conservar la trazabilidad establecida en los documentos de requisitos.
 
 
-## 5. Plantilla de Especificación de Casos de Uso
 
-Cada funcionalidad de TRANSAFE deberá documentarse utilizando la siguiente estructura:
-
-| Campo | Detalle / Especificación |
-|---|---|
-| **Código** | Código asignado al caso de uso. |
-| **Versión** | 1.0 (Borrador / Revisión / Aprobado). |
-| **Fecha de Creación** | DD/MM/AAAA. |
-| **Autor(es)** | Nombres y apellidos de los aprendices responsables. |
-| **Requisito(s) Asociado(s)** | Código del requisito funcional general y código específico de la matriz. |
-| **Descripción** | Resumen del objetivo y resultado esperado de la funcionalidad. |
-| **Actor(es)** | Principal: usuario que inicia la interacción. Secundarios: servicios externos que participan. |
-| **Precondiciones** | Condiciones que deben cumplirse antes de ejecutar el caso de uso. |
-| **Flujo Normal (Principal)** | Acciones realizadas por el actor y respuestas correspondientes del sistema. |
-| **Flujo Alternativo / Excepciones** | Situaciones que pueden modificar o impedir el desarrollo normal del caso de uso. |
-| **Postcondiciones** | Resultado obtenido después de ejecutar correctamente la funcionalidad. |
-| **Prioridad** | Alta / Media / Baja, según la matriz de requisitos. |
-| **Reglas de Negocio (RN)** | Condiciones y validaciones propias del funcionamiento de TRANSAFE. |
-| **Observaciones** | Consideraciones técnicas, integraciones y dependencias externas. |
-
-
-
-## 6. Criterios de Evaluación y Buenas Prácticas
-
-| Aspecto | Criterio de Aceptación |
-|---|---|
-| **Consistencia** | Los nombres de los casos de uso deben iniciar con un verbo en infinitivo, como Registrar, Consultar, Actualizar, Validar o Generar. |
-| **Trazabilidad** | Cada caso de uso debe estar relacionado con uno o varios requisitos funcionales de TRANSAFE. |
-| **Completitud de Flujos** | El flujo normal debe describir las acciones del actor y las respuestas del sistema. |
-| **Manejo de Errores** | Los flujos alternativos deben contemplar situaciones como datos inválidos, errores de autenticación o fallos de conexión. |
-| **Claridad de Actores** | Los actores deben representar usuarios o servicios externos que interactúan con la plataforma. |
-| **Coherencia Funcional** | Los casos de uso deben respetar las funcionalidades y restricciones establecidas en el alcance del proyecto. |
-| **Relaciones UML** | Las relaciones `<<include>>` y `<<extend>>` deben utilizarse correctamente según el comportamiento de cada funcionalidad. |
-| **Trazabilidad Documental** | Los diagramas deben coincidir con las fichas técnicas y los requisitos registrados en la matriz. |
 
 ### Consideraciones y Restricciones del Proyecto
 
@@ -259,21 +172,7 @@ La documentación de los casos de uso debe respetar las siguientes condiciones:
 - **Infraestructura:** el sistema utiliza servicios de almacenamiento en la nube y depende de la disponibilidad de los servicios externos integrados.
 
 
-## Equipo de Trabajo y Créditos
 
-**Institución:** Servicio Nacional de Aprendizaje (SENA).  
-**Regional:** Boyacá.  
-**Centro de Formación:** Centro Minero.  
-**Programa:** Tecnólogo en Análisis y Desarrollo de Software (ADSO).  
-**Proyecto Formativo:** TRANSAFE – Plataforma web para la gestión, monitoreo y seguridad del transporte.  
-**Empresa:** TranSoga S.A.S.
 
-**Aprendices responsables:**
-
-- José Santiago Peña González.
-- Stephany Julieth Pesca Riveros.
-- Juliet Johana Ochoa Londoño.
-
-**Vigencia:** Año 2026.
-
-**TRANSAFE – Gestión, monitoreo y seguridad para el transporte.**
+**TRANSAFE – Gestión, monitoreo y seguridad para el transporte.**  
+**Vigencia:** Año 2026
