@@ -1,4 +1,4 @@
-# Especificación y Diagramación de Casos de Uso UML – TRANSAFE
+# Diseño de Software / Interfaz UI/UX (Scrum). – TRANSAFE
 
 ### Servicio Nacional de Aprendizaje (SENA) | Regional Boyacá – Centro Minero
 
