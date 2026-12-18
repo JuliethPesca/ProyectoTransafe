@@ -75,14 +75,14 @@ Para diseñar la solución de software de TRANSAFE de forma colaborativa y orden
 
 | Integrante | Rol en el Proyecto | Perfil de GitHub |
 | :--- | :--- | :--- |
-| **Stephany Julieth Pesca Riveros** | Scrum Master / Diseño UI | [@JuliethPesca](https://github.com)|
+| **Stephany Julieth Pesca Riveros** | Scrum Master / Diseño UI | [@JuliethPesca](https://github.com) |
 | **José Santiago Peña González** | Desarrollador / Diseño UI | [@Josesantiagopena](https://github.com) |
-| **Juliet Johana Ochoa Londoño** | Desarrolladora / Diseño UI | [Johanit00](https://github.com) |
+| **Juliet Johana Ochoa Londoño** | Desarrolladora / Diseño UI | [@Johanit00](https://github.com) |
 
 
 
 
-### Requisitos funcionales generales
+## 6. Requisitos funcionales generales
 
 | Código | Requisito funcional | Descripción |
 |---|---|---|
@@ -93,7 +93,7 @@ Para diseñar la solución de software de TRANSAFE de forma colaborativa y orden
 | RF5 | Calificación del Servicio | Permite a los pasajeros calificar el servicio y registrar observaciones mediante un código QR. |
 | RF6 | Reportes y Consultas | Permite consultar y generar reportes relacionados con conductores, monitoreo, alertas, calificaciones y demás información operativa. |
 
-### Organización de los módulos y códigos específicos
+## 7.Organización de los módulos y códigos específicos
 
 **1. Gestión de Usuarios y Conductores**
 
@@ -157,7 +157,7 @@ Los códigos anteriores se toman como referencia de la matriz del proyecto. Su a
 
 
 
-### Consideraciones y Restricciones del Proyecto
+## 8.Consideraciones y Restricciones del Proyecto
 
 La documentación de los casos de uso debe respetar las siguientes condiciones:
 
