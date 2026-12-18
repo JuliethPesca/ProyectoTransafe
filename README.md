@@ -76,7 +76,7 @@ Para diseñar la solución de software de TRANSAFE de forma colaborativa y orden
 | Integrante | Rol en el Proyecto | Perfil de GitHub |
 | :--- | :--- | :--- |
 | **Stephany Julieth Pesca Riveros** | Scrum Master / Diseño UI | [@JuliethPesca](https://github.com) |
-| **José Santiago Peña González** | Desarrollador / Diseño UI | [@UsuarioGitHub](https://github.com) |
+| **José Santiago Peña González** | Desarrollador / Diseño UI | [@Jpsesantiagopena](https://github.com) |
 | **Juliet Johana Ochoa Londoño** | Desarrolladora / Diseño UI | [@UsuarioGitHub](https://github.com) |
 
 
